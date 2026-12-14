@@ -1,0 +1,5 @@
+Document ID: 48
+
+Data Security: Customer information must be protected. Access to confidential data requires authorization.
+
+This document is part of the enterprise customer intelligence knowledge base.

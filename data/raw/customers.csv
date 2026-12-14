@@ -1,0 +1,11 @@
+age,tenure,monthly_charges,total_charges,contract,churn
+25,2,70,140,Month-to-month,1
+35,24,60,1440,One year,0
+45,36,80,2880,Two year,0
+22,1,90,90,Month-to-month,1
+50,48,55,2640,Two year,0
+30,6,75,450,Month-to-month,1
+40,30,65,1950,One year,0
+28,3,85,255,Month-to-month,1
+55,60,50,3000,Two year,0
+33,12,70,840,One year,0
